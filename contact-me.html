@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Me - Akshaya</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #172033;
+      background: #f4f7fb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background:
+        radial-gradient(circle at top left, rgba(99, 102, 241, 0.16), transparent 32rem),
+        #f4f7fb;
+    }
+
+    main {
+      width: min(720px, 100%);
+      padding: clamp(32px, 8vw, 64px);
+      border: 1px solid rgba(23, 32, 51, 0.08);
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.92);
+      box-shadow: 0 24px 60px rgba(35, 45, 75, 0.12);
+    }
+
+    h1 {
+      margin: 0 0 32px;
+      text-align: center;
+      font-size: clamp(2.25rem, 8vw, 4rem);
+      letter-spacing: -0.05em;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 12px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .contact-item {
+      display: grid;
+      grid-template-columns: 100px 1fr;
+      gap: 12px;
+      align-items: center;
+      padding: 16px;
+      border-radius: 12px;
+      background: #f8fafc;
+    }
+
+    .label {
+      color: #344054;
+      font-weight: 800;
+    }
+
+    a {
+      color: #4f46e5;
+      font-weight: 700;
+      overflow-wrap: anywhere;
+    }
+
+    a:hover {
+      text-decoration-thickness: 2px;
+    }
+
+    @media (max-width: 520px) {
+      .contact-item {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Contact Me</h1>
+    <ul class="contact-list">
+      <li class="contact-item">
+        <span class="label">Email</span>
+        <a href="mailto:akshayasaravanan478@gmail.com">akshayasaravanan478@gmail.com</a>
+      </li>
+      <li class="contact-item">
+        <span class="label">GitHub</span>
+        <a href="https://github.com/akshaya" target="_blank" rel="noopener noreferrer">github.com/akshaya</a>
+      </li>
+      <li class="contact-item">
+        <span class="label">City</span>
+        <span>Nagercoil</span>
+      </li>
+    </ul>
+  </main>
+</body>
+</html>
