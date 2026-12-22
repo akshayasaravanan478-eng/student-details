@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Akshaya - Learning Journey</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #f4f7fb;
+      color: #172033;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background:
+        radial-gradient(circle at top left, rgba(99, 102, 241, 0.16), transparent 32rem),
+        #f4f7fb;
+    }
+
+    main {
+      width: min(720px, 100%);
+      padding: clamp(32px, 8vw, 64px);
+      border: 1px solid rgba(23, 32, 51, 0.08);
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.92);
+      box-shadow: 0 24px 60px rgba(35, 45, 75, 0.12);
+      text-align: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      color: #6366f1;
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.5rem, 9vw, 5rem);
+      line-height: 1;
+      letter-spacing: -0.05em;
+    }
+
+    .intro {
+      max-width: 520px;
+      margin: 24px auto 32px;
+      color: #667085;
+      font-size: 1.08rem;
+      line-height: 1.7;
+    }
+
+    .learning-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .learning-list li {
+      padding: 13px 20px;
+      border-radius: 999px;
+      background: #6366f1;
+      color: white;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <main id="main">
+    <div class="eyebrow">Hello</div>
+    <h1>Hi, I'm Akshaya</h1>
+    <p class="intro">What I am learning:</p>
+    <ul class="learning-list" aria-label="Topics Akshaya is learning">
+      <li>Linux</li>
+      <li>Git</li>
+      <li>GitHub</li>
+      <li>AWS</li>
+    </ul>
+  </main>
+</body>
+</html>
