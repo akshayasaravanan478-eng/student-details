@@ -9,6 +9,7 @@
 <body>
   <main>
     <h1>Contact Me</h1>
+    <p id="form-status" role="status" aria-live="polite"></p>
     <ul class="contact-list">
       <li class="contact-item">
         <span class="label">Email</span>
@@ -23,6 +24,31 @@
         <span>Nagercoil</span>
       </li>
     </ul>
+    <section aria-labelledby="message-heading">
+      <h2 id="message-heading">Send a message</h2>
+      <form action="/contact" method="post">
+        <label>
+          Name
+          <input type="text" name="name" placeholder="Enter your name" required>
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="Enter your email" required>
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="5" placeholder="Enter your message" required></textarea>
+        </label>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
   </main>
+  <script>
+    const status = new URLSearchParams(window.location.search).get("status");
+    if (status === "success") {
+      document.querySelector("#form-status").textContent =
+        "Thank you! Your message has been saved.";
+    }
+  </script>
 </body>
 </html>
