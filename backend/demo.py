@@ -147,6 +147,7 @@ class ContactHandler(BaseHTTPRequestHandler):
         if route.path in {
             "/about-me.html",
             "/student-details.html",
+            "/hello-welcome.html",
         }:
             self.send_file(PROJECT_DIR / route.path.lstrip("/"))
             return
